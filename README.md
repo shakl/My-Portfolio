@@ -52,7 +52,7 @@
       <h2 id="contact-title">Contact</h2>
       <p>Want to work together? Reach me at:</p>
       <address>
-        <a href="mailto:you@example.com">you@example.com</a>
+        <a href="mailto:shaznaz1026@gmail.com">shaznaz1026@gmail.com</a>
       </address>
     </section>
   </main>
